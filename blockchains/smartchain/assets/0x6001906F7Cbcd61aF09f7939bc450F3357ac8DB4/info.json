@@ -1,0 +1,11 @@
+{
+  "name": "Tether USD",
+  "symbol": "USDT",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Tether USD token on BNB Smart Chain.",
+  "website": "",
+  "explorer": "https://bscscan.com/token/0x6001906F7Cbcd61aF09f7939bc450F3357ac8DB4",
+  "status": "active",
+  "id": "0x6001906F7Cbcd61aF09f7939bc450F3357ac8DB4"
+}
